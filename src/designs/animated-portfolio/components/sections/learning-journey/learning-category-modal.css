@@ -1,0 +1,178 @@
+.ap-learning-modal-portal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  --ap-bg: #11131b;
+  --ap-surface: #191c27;
+  --ap-card: #1c202c;
+  --ap-text: #f4f5fa;
+  --ap-muted: #a3a8b7;
+  --ap-line: rgba(226, 229, 242, 0.13);
+  --ap-purple: #b48aff;
+  color: var(--ap-text);
+  pointer-events: none;
+}
+
+.ap-learning-modal-portal[data-open='true'] {
+  pointer-events: auto;
+}
+
+.ap-learning-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  padding: 28px 18px;
+  background: rgba(5, 6, 12, 0.78);
+  backdrop-filter: blur(12px);
+}
+
+.ap-learning-modal {
+  width: min(860px, 100%);
+  max-height: min(88dvh, 900px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--ap-line, rgba(255, 255, 255, 0.12));
+  border-radius: 20px;
+  background: var(--ap-bg, #11131a);
+  color: var(--ap-text);
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.45);
+}
+
+.ap-learning-modal__header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(20px, 4vw, 30px);
+  border-bottom: 1px solid var(--ap-line, rgba(255, 255, 255, 0.12));
+  background: var(--ap-surface, #171923);
+}
+
+.ap-learning-modal__header > div {
+  min-width: 0;
+}
+.ap-learning-modal__header > div > span {
+  color: var(--ap-purple, #b99aff);
+  font:
+    700 9px/1.4 'DM Mono',
+    monospace;
+  letter-spacing: 0.16em;
+}
+.ap-learning-modal__header h2 {
+  margin: 8px 0 5px;
+  font-size: clamp(21px, 4vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.ap-learning-modal__header p {
+  margin: 0;
+  color: var(--ap-muted, #a4a2af);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.ap-learning-modal__header > button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--ap-line, rgba(255, 255, 255, 0.12));
+  border-radius: 12px;
+  color: var(--ap-text, #f5f3fa);
+  background: var(--ap-card, #1d202a);
+  cursor: pointer;
+}
+.ap-learning-modal__header > button:hover {
+  border-color: var(--ap-purple, #b99aff);
+}
+.ap-learning-modal__body {
+  min-height: 180px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(18px, 4vw, 30px);
+}
+.ap-learning-modal__body .ap-learning-detail {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ap-learning-modal__body .ap-learning-detail__heading {
+  padding-top: 0;
+}
+.ap-learning-modal__state {
+  display: flex;
+  min-height: 180px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--ap-muted, #a4a2af);
+  text-align: center;
+}
+.ap-learning-modal__state p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.ap-learning-modal__state button {
+  padding: 9px 15px;
+  border: 1px solid var(--ap-line, rgba(255, 255, 255, 0.12));
+  border-radius: 9px;
+  color: var(--ap-text, #f5f3fa);
+  background: var(--ap-surface, #171923);
+  cursor: pointer;
+}
+.ap-learning-modal__spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--ap-line, rgba(255, 255, 255, 0.15));
+  border-top-color: var(--ap-purple, #b99aff);
+  border-radius: 50%;
+  animation: ap-learning-spin 0.7s linear infinite;
+}
+@keyframes ap-learning-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ap-learning-modal-portal[data-theme='light'] .ap-learning-modal {
+  --ap-bg: #fff;
+  --ap-surface: #f7f6fb;
+  --ap-card: #fff;
+  --ap-text: #242330;
+  --ap-muted: #686777;
+  --ap-line: rgba(36, 35, 48, 0.12);
+  --ap-purple: #7556c8;
+}
+
+@media (max-width: 640px) {
+  .ap-learning-modal-backdrop {
+    align-items: end;
+    padding: 0;
+  }
+  .ap-learning-modal {
+    width: 100%;
+    max-height: 92dvh;
+    border-radius: 20px 20px 0 0;
+    border-bottom: 0;
+  }
+  .ap-learning-modal__header {
+    padding: 20px 18px;
+  }
+  .ap-learning-modal__body {
+    padding: 20px 18px 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ap-learning-modal__spinner {
+    animation-duration: 1.8s;
+  }
+}

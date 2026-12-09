@@ -1,0 +1,28 @@
+:root {
+  font-family: 'Manrope', sans-serif;
+  color: #edf0f7;
+  background: #080b12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --bg: #080b12;
+  --surface: #0e131e;
+  --surface-2: #121a28;
+  --line: rgba(160, 177, 204, 0.13);
+  --muted: #98a4b8;
+  --text: #edf0f7;
+  --purple: #a78bfa;
+  --cyan: #67e8f9;
+  --green: #b4f36b;
+  --mono: 'DM Mono', monospace;
+  --radius: 18px;
+  --container: 1160px;
+}
+* {
+  box-sizing: border-box;
+}
+/* Responsive layout foundation: comfortable sizing from compact laptops to large displays. */
+:root {
+  --container: 1280px;
+}
