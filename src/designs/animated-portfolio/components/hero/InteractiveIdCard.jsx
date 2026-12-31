@@ -13,7 +13,7 @@ export default function InteractiveIdCard() {
   const cardRef = useRef(null);
   const motionState = useIdCardMotion(cardRef);
   const data = profile.data;
-  const profileImage = data?.avatar || '/images/jaykish-3d-developer-avatar.webp';
+  const profileImage = '/images/venkata-kishore-profile.webp';
 
   return (
     <div className="ap-id-stage">
