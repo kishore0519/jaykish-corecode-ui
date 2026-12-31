@@ -785,7 +785,7 @@
   align-items: center;
   gap: 42px;
   padding: 17px 0;
-  animation: ap-ticker-scroll 35s linear infinite;
+  animation: ap-ticker-scroll 90s linear infinite;
 }
 
 .ap-ticker-track span {
