@@ -13,7 +13,7 @@ export const PUBLIC_ROUTES = [
   {
     id: 'about',
     path: '/about',
-    label: 'About',
+    label: 'Profile',
     sectionId: 'about',
     enabled: true,
     showInNavigation: true,
@@ -22,7 +22,7 @@ export const PUBLIC_ROUTES = [
   {
     id: 'education',
     path: '/education',
-    label: 'Learning Journey',
+    label: 'Journey',
     sectionId: 'education',
     enabled: true,
     showInNavigation: true,
@@ -40,7 +40,7 @@ export const PUBLIC_ROUTES = [
   {
     id: 'projects',
     path: '/projects',
-    label: 'Projects & Case Studies',
+    label: 'Projects',
     sectionId: 'projects',
     enabled: true,
     showInNavigation: true,
@@ -67,7 +67,7 @@ export const PUBLIC_ROUTES = [
   {
     id: 'skills',
     path: '/skills',
-    label: 'Technologies I Work With',
+    label: 'Tech Stack',
     sectionId: 'skills',
     enabled: true,
     showInNavigation: true,
